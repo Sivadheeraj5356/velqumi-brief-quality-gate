@@ -1,0 +1,19 @@
+{
+  "title": "October tender activity",
+  "summary": "Tender volume rose while vendor onboarding slowed.",
+  "sources": [],
+  "claims": [
+    {
+      "text": "The portal published 412 new infrastructure tenders in October, up 17 percent over September.",
+      "citations": ["src-1"]
+    },
+    {
+      "text": "Award cycles shortened, with the portal reporting \"average award cycles shortened to 23 days\".",
+      "citations": ["src-1"]
+    },
+    {
+      "text": "New vendor onboarding fell to 96 in October from 140 in September.",
+      "citations": ["src-2"]
+    }
+  ]
+}
